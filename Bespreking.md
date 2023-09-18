@@ -45,4 +45,4 @@
 
 - Niet te ingewikkelde dingen vertellen.
 - Blijf bij hun vraag en dwaal niet af.
-- 
+- Niet schelden
